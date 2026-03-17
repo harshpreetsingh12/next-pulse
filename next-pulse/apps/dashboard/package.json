@@ -1,0 +1,31 @@
+{
+  "name": "dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@duckdb/duckdb-wasm": "1.33.1-dev20.0",
+    "@upstash/redis": "^1.37.0",
+    "framer-motion": "^12.37.0",
+    "lucide-react": "^0.577.0",
+    "next-pulse": "workspace:*",
+    "tremor": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.2.1",
+    "@types/react": "19.2.14",
+    "autoprefixer": "^10.4.27",
+    "next": "^15.5.12",
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.0.0"
+  }
+}
